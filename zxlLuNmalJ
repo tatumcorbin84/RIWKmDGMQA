@@ -1,0 +1,21 @@
+import random
+
+# Generate a random number between 1 and 10
+random_number = random.randint(1, 10)
+
+# Generate a list of 5 random numbers between 1 and 100
+random_numbers_list = [random.randint(1, 100) for _ in range(5)]
+
+# Create a dictionary of random fruits and their corresponding colors
+fruits = ['apple', 'banana', 'orange', 'kiwi', 'watermelon']
+colors = ['red', 'yellow', 'orange', 'green', 'red']
+fruits_colors_dict = {fruit: color for fruit, color in zip(fruits, colors)}
+
+# Shuffle the list of fruits
+random.shuffle(fruits)
+
+# Print out the random number, list of random numbers, and dictionary of fruits and their colors
+print("Random Number:", random_number)
+print("List of Random Numbers:", random_numbers_list)
+print("Dictionary of Fruits and Their Colors:", fruits_colors_dict)
+print("Shuffled List of Fruits:", fruits)
